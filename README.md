@@ -1,135 +1,136 @@
 # Muhammad Isa Haameem
 
-📍 Chennai, India  
+📍 Chennai, India
 
-🔗 [LinkedIn](https://linkedin.com/in/muhammad-isa-haameem-ba420834a)  
-
+📧 [isahameem@gmail.com](mailto:isahameem@gmail.com)
+🔗 LinkedIn: https://linkedin.com/in/muhammad-isa-haameem-ba420834a
+💻 GitHub: https://github.com/IsaHaaMEEM
 
 ---
 
 ## 🚀 About Me
 
-Computer Science student focused on **backend engineering and distributed systems**.
+Computer Science student focused on backend engineering, distributed systems, and scalable application development.
 
-I build scalable systems with a strong emphasis on:
-- System design
-- Concurrency
-- Distributed architecture
-- High-performance APIs
+Skilled in Java, Spring Boot, PostgreSQL, Redis, Docker, and Python with experience building secure REST APIs, concurrent systems, and distributed architectures.
+
+Interested in:
+
+* Backend Engineering
+* Distributed Systems
+* System Design
+* Concurrency & Multithreading
+* Scalable Infrastructure
 
 ---
 
 ## 🎓 Education
 
-**SRM Institute of Science and Technology, Chennai**  
-B.Tech in Computer Science  
-📊 CGPA: 8.55 / 10
+### SRM Institute of Science and Technology, Chennai
+
+**B.Tech in Computer Science and Engineering**
+
+📊 CGPA: **8.55 / 10**
 
 ---
 
 ## 💼 Experience
 
-### Software Development Trainee  
+### Software Development Trainee
+
 **NoviTech R&D Pvt. Ltd.** *(Oct 2024 – Nov 2024)*
 
-- Built REST APIs and authentication modules  
-- Worked on frontend–backend integration  
-- Gained hands-on experience with databases and backend systems  
+* Completed backend development training
+* Built REST APIs and authentication modules
+* Worked on frontend-backend integration
+* Performed database operations and backend development tasks
 
 ---
 
 ## 🧠 Projects
 
+### 🔹 UPI Offline Mesh — Distributed Deferred Settlement System
+
+**Tech:** Java, Spring Boot, PostgreSQL, Docker, RSA, AES-GCM
+
+* Built a Spring Boot backend simulating offline UPI payments through a mesh-style network
+* Implemented RSA-OAEP and AES-256-GCM hybrid encryption
+* Added nonce validation and timestamp freshness checks
+* Designed an idempotent settlement pipeline
+* Implemented transactional debit-credit settlement with optimistic locking
+* Built monitoring dashboards and REST APIs
+* Simulated distributed payment delivery without external infrastructure
+
+---
+
 ### 🔹 KVSync — Distributed Key-Value Store
-**Tech:** Python, TCP, Threading  
 
-- Built distributed KV store using consistent hashing  
-- Implemented WAL for durability & crash recovery  
-- Designed thread-safe concurrent system  
-- Added async replication & request routing  
-- Developed custom TCP protocol + observability APIs  
+**Tech:** Python, TCP Sockets, Threading, Consistent Hashing
 
----
-
-### 🔹 Distributed API Gateway & Traffic Management Platform
-**Tech:** NestJS, Redis, PostgreSQL, Docker, Next.js  
-
-- Built API gateway for routing requests across services  
-- Implemented token-bucket rate limiting (Redis)  
-- Added JWT & API key authentication  
-- Designed logging + metrics system  
-- Built monitoring dashboard for traffic analysis  
-- Performed load testing for scalability validation  
-
----
-
-### 🔹 Distributed Job Queue System
-**Tech:** NestJS, Redis, BullMQ, PostgreSQL  
-
-- Built async job processing system  
-- Designed distributed worker architecture  
-- Implemented retry logic, delayed jobs, priority queues  
-- Created APIs for monitoring system performance  
+* Built a distributed key-value store using Python and TCP sockets
+* Designed thread-safe storage for concurrent read/write operations
+* Implemented consistent hashing and transparent request routing
+* Developed WAL-based persistence and crash recovery mechanisms
+* Built asynchronous replication and node health monitoring
+* Developed APIs for cluster monitoring and observability
 
 ---
 
 ## 🛠️ Technical Skills
 
-### Languages
-- Python, JavaScript, TypeScript, SQL  
+### Programming Languages
 
-### Backend
-- Node.js, NestJS, FastAPI, REST APIs  
+Java, Python, SQL
 
-### Frontend
-- React, Next.js, Tailwind CSS  
+### Frameworks & Technologies
+
+Spring Boot, Hibernate, JDBC
 
 ### Databases
-- PostgreSQL, MongoDB, Redis  
 
-### Systems & Concepts
-- Distributed Systems  
-- Consistent Hashing  
-- Write-Ahead Logging (WAL)  
-- Concurrency & Multithreading  
+PostgreSQL, Redis
+
+### Systems & Networking
+
+Distributed Systems
+Concurrency & Multithreading
+TCP/IP & Socket Programming
 
 ### Tools
-- Docker, BullMQ, Git, Linux  
 
-### Networking
-- TCP/IP, Sockets  
+Docker, Git, Linux, Maven, Kafka
+
+### Core Computer Science
+
+Data Structures & Algorithms
+DBMS
+Operating Systems
+Computer Networks
 
 ---
 
 ## 🏆 Achievements
 
-- 🥇 **Top 5** — PrayACThon Hackathon (MIT Campus, Anna University)  
-- 🚀 Selected — IndiaAI Gen-AI Hackathon (IISc x IBM)  
-- 📜 Certified in Multithreading & Concurrency  
+🥇 Top 5 — PrayACThon Hackathon (MIT Campus, Anna University)
+
+🚀 Selected — IndiaAI Gen-AI Hackathon (IISc × IBM)
 
 ---
 
-## 🎯 Career Focus
+## 📌 Current Focus
 
-I am actively seeking opportunities in:
-- Backend Engineering  
-- Distributed Systems  
-- Scalable Infrastructure  
-
-I aim to build systems that handle **real-world scale, high concurrency, and reliability**.
-
----
-
-## 📌 What I’m Currently Working On
-
-- Advanced system design patterns  
-- Distributed architectures  
-- High-performance backend systems  
+* Distributed Systems
+* System Design
+* Backend Engineering
+* Concurrency & Multithreading
+* Scalable Infrastructure
 
 ---
 
-## 🤝 Let’s Connect
+## 🤝 Let's Connect
 
-If you're working on interesting backend or distributed systems problems, feel free to reach out!
+📧 Email: [isahameem@gmail.com](mailto:isahameem@gmail.com)
 
-📧 isahameem@gmail.com
+🔗 LinkedIn: https://linkedin.com/in/muhammad-isa-haameem-ba420834a
+
+💻 GitHub: https://github.com/IsaHaaMEEM
